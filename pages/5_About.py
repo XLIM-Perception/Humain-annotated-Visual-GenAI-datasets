@@ -19,13 +19,9 @@ st.markdown(
     "and the released data. Values are taken as reported; *not disclosed* means the sources do not give them."
 )
 st.subheader("How to cite")
-# TODO(authors): add venue, year and DOI once published.
-st.code("A. Ibrahim, A. Sendjasni, M.-C. Larabi. Subjective Assessment of AI-Generated Visual Content: "
-        "A Systematic Survey. (venue, year, DOI to be added)", language=None)
+st.code("A. Ibrahim, A. Sendjasni, M.-C. Larabi. Human-Centric Evaluation of AI-Generated Visual Content: "
+        "A Systematic Survey. (Submitted to Elsevier Computer Science Review)", language=None)
 st.subheader("Team and contact")
 st.markdown("ICONES team, XLIM, University of Poitiers, France. Corrections and new entries: see **Contribute**.")
 st.subheader("Licenses")
-# TODO(authors): confirm the data license.
-st.markdown("Code: MIT License. Data: license to be confirmed by the authors. Each listed dataset keeps its own "
-            "license, shown on its page.")
 st.caption(f"Data exported {meta['exported']}.")
