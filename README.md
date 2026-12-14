@@ -20,8 +20,6 @@ Datasets released after the survey's search period (`tables/post_survey.json` in
 
 Deep link to a dataset: `.../Search?dataset=<name>`.
 
-## Before deployment (TODO)
+## TODOs
 
 - Contact address and issue tracker in `pages/4_Contribute.py`.
-- Citation (venue, DOI) in `pages/5_About.py`.
-- Data license in `pages/5_About.py`.
