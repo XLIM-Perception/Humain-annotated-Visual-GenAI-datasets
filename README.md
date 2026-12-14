@@ -1,7 +1,6 @@
 # AIGC Human-Judgment Dataset Explorer
 
-Search, filter and compare the datasets reviewed in the survey *Subjective Assessment of AI-Generated Visual
-Content: A Systematic Survey* (Ibrahim, Sendjasni, Larabi).
+Search, filter and compare the datasets reviewed in the survey *Human-Centric Evaluation of AI-Generated Visual Content: A Systematic Survey* (Ibrahim, Sendjasni, Larabi).
 
 ## Run
 
