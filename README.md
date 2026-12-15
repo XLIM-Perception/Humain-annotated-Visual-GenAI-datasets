@@ -20,9 +20,9 @@ Datasets released after the survey's search period (`tables/post_survey.json` in
 Deep link to a dataset: `.../Search?dataset=<name>`.
 
 ## Authors
-    - **Ahmed Ibrahim**, CNRS XLIM UMR 7252, Univ. de Poitiers, France
-    - **Dr. Abderrezzaq Sendjasni**, CNRS XLIM UMR 7252, Univ. de Poitiers, France
-    - **Prof. Mohamed-Chaker Larabi**, CNRS XLIM UMR 7252, Univ. de Poitiers, France
+- **Ahmed Ibrahim**, CNRS XLIM UMR 7252, Univ. de Poitiers, France
+- **Dr. Abderrezzaq Sendjasni**, CNRS XLIM UMR 7252, Univ. de Poitiers, France
+- **Prof. Mohamed-Chaker Larabi**, CNRS XLIM UMR 7252, Univ. de Poitiers, France
     
 ## License
 
